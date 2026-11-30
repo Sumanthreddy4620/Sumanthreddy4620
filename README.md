@@ -1,48 +1,31 @@
-# Hi, I'm Sumanth
+# Sumanth Reddy Kasireddy
 
-**Sumanth Reddy Kasireddy · AI Engineer · Computer Science Student · Class of 2027**
+**AI/ML Engineering | LLM Applications & RAG**
 
-I build web applications with interactive interfaces and AI features. My interests span full-stack development, RAG applications, and autonomous coding agents.
+I'm a computer science student at UMass Lowell, graduating in 2027. I build Python backends for LLM applications, including tool-calling agents, document retrieval pipelines, and evaluation suites.
 
 [Portfolio](https://sumanthreddykasireddy.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sumanthreddykasireddy/)
 
-## About me
+## Featured projects
 
-I'm studying Computer Science at the University of Massachusetts Lowell.
+### [RouteProof](https://github.com/Sumanthreddy4620/RouteProof)
 
-- Building an AI-powered portfolio with an interactive 3D experience.
-- Building my skills in Python, LangChain, and LangGraph for AI applications and agent workflows.
-- Practicing data structures and algorithms in C++, with a focus on dynamic programming, backtracking, union-find, and tries.
+A FastAPI gateway with hybrid model routing, fallback, caching, tool calling, and SQLite usage tracking. In a 36-task benchmark comparison, auto-routing matched the always-strong policy's pass rate and reduced estimated LLM cost by **44.30%**.
 
-## Selected projects
+### [Local RAG System](https://github.com/Sumanthreddy4620/local-rag-system)
 
-### Portfolio
+A document question-answering pipeline that indexes PDFs in OpenSearch, uses OCR for scanned pages, and combines BM25 with vector search. Ollama generates answers using the retrieved passages.
 
-An interactive portfolio featuring a 3D mechanical keyboard, GSAP animations, and a retrieval-augmented AI chatbot that answers questions about my work.
+### [Plantio](https://github.com/Sumanthreddy4620/Plantio)
 
-**Built with:** React, React Three Fiber, GSAP, Tailwind CSS, Groq, and Supabase pgvector.
+A full-stack plant care app with image-based assistance, a growth journal, and botanical search. [Live site](https://plantio-plants.vercel.app/)
 
-[Live site](https://sumanthreddykasireddy.vercel.app) · [Source code](https://github.com/Sumanthreddy4620/portfolio)
+### [Interactive Portfolio](https://github.com/Sumanthreddy4620/portfolio)
 
-### Plantio
+A React Three Fiber portfolio with GSAP animations and a RAG assistant backed by pgvector. [Live site](https://sumanthreddykasireddy.vercel.app)
 
-A full-stack plant care platform with photo-based plant health analysis, an AI chatbot, a photo growth journal, and a searchable species database.
+## Skills
 
-**Built with:** React, Node.js, Gemini Vision API, Supabase, and Canvas API.
-
-[Live site](https://plantio-plants.vercel.app/) · [Source code](https://github.com/Sumanthreddy4620/Plantio)
-
-## Technologies
-
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, C++, C, JavaScript, SQL |
-| AI frameworks & APIs | LangChain, LangGraph, Groq, Gemini Vision API, Jina AI |
-| AI concepts | Retrieval-augmented generation (RAG), embeddings, vector search, LLM API integration |
-| Frontend | React, Three.js, React Three Fiber, GSAP, Tailwind CSS |
-| Backend & data | Node.js, Express, Supabase, pgvector, REST APIs, JWT |
-| Tools & deployment | Git, WSL2, Vercel, Render, Antigravity |
-
----
-
-Interested in my work? Explore my [projects](https://github.com/Sumanthreddy4620?tab=repositories) or connect on [LinkedIn](https://www.linkedin.com/in/sumanthreddykasireddy/).
+- **AI engineering** · RAG, hybrid search, tool calling, LLM evaluation, LangChain, LangGraph, LangSmith observability
+- **Backend and data** · Python, FastAPI, SQL, OpenSearch, PostgreSQL, SQLite, Docker
+- **Full stack** · JavaScript, React, Node.js, Express.js, Supabase, REST APIs
